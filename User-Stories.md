@@ -10,3 +10,15 @@ Conversation:
 
 Confirmation:
 - Ensure that the Cruiser and Destroyer ships are removed and have been replaced with the two Civilian Ships.
+
+-----------------------------------------------------------------------------------------------------------
+Author: Chase McWhirt
+
+As a user, I would like the civilian ships to sink in one shot so that the game feels more realistic.
+
+Conversation:
+- The player will now be able to easily sink civilian ships so it feels more realistic.
+- The civilian ship class will gain a public function and a boolean (destroy() and isHit).
+
+Confirmation:
+- Ensure civilian ships sink in one shot.
