@@ -1,4 +1,4 @@
-**Sequence Diagram**
+![](https://drive.google.com/file/d/0B3TDF0HCJwDVUnZ3STduTFpXSkk/view?usp=sharing)**Sequence Diagram**
 
 Author: Joshua Lioy
 
