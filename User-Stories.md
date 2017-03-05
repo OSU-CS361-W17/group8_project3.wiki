@@ -22,3 +22,20 @@ Conversation:
 
 Confirmation:
 - Ensure civilian ships sink in one shot.
+
+-----------------------------------------------------------------------------------------------------------
+Author: Tsewei Peng
+
+As a user, I would like the player to be able to scan enemy's territory to make the game more strategic.
+
+Conversation:
+- The player will now be able to scan enemy's territory with a certain radius.
+- The player will be able to see all the ships in the scanned area.
+- The player only has a fixed numbers of scans that can be used in each round of game.
+
+Confirmation: 
+- The player have a "scan" button, as well as a coordinate option menu to select position to scan.
+- The player will be able to see the ships when scanning an area.
+- The scan button disables after a fixed number of scans.
+
+-----------------------------------------------------------------------------------------------------------
