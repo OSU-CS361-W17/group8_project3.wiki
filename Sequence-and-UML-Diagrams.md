@@ -1,4 +1,4 @@
-![](https://drive.google.com/file/d/0B3TDF0HCJwDVUnZ3STduTFpXSkk/view?usp=sharing)**Sequence Diagram**
+**Sequence Diagram**
 
 Author: Joshua Lioy
 
@@ -19,5 +19,4 @@ Author: Chase McWhirt
 **Implemented UML Diagram**
 
 Author: Tsewei Peng
-![uml_three]
-(https://drive.google.com/file/d/0B3TDF0HCJwDVUnZ3STduTFpXSkk/view?usp=sharing)
+[Implemented UML Diagram](https://drive.google.com/file/d/0B3TDF0HCJwDVUnZ3STduTFpXSkk/view?usp=sharing)
